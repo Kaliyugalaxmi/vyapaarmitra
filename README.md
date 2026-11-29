@@ -87,42 +87,33 @@ The application uses transaction understanding and preview-based confirmation to
 ## ⚙️ How It Works
 
 ```text
-       Merchant
-           |
-           | Speaks a Command
-           v
-   React Native App
-        (Expo)
-           |
-           | Audio Upload
-           v
-     FastAPI Backend
-           |
-           v
-       Sarvam AI
-     Speech-to-Text
-           |
-           v
-    Transcribed Text
-           |
-           v
-  Intent Classification
-           |
-           v
-    Entity Extraction
-     (Name and Amount)
-           |
-           v
-   Transaction Preview
-           |
-           v
-  Merchant Confirmation
-           |
-           v
-    Database Operations
-           |
-           v
-       PostgreSQL
+Merchant
+   |
+   | Speaks
+   v
+Mobile App (React Native)
+   |
+   | Sends Audio
+   v
+FastAPI Backend
+   |
+   v
+Sarvam AI
+   |
+   | Converts Voice into Text
+   v
+Text Processing
+   |
+   | Finds Customer Name and Amount
+   v
+Transaction Preview
+   |
+   | Merchant Confirms
+   v
+SQLAlchemy
+   |
+   v
+PostgreSQL Database
 ```
 
 ---
