@@ -332,8 +332,5 @@ By combining voice interaction, speech recognition, and backend transaction proc
 
 Built as part of the Paytm Build for India AI Hackathon 2026.
 
----
 
-## 📄 License
 
-This project was developed as part of the Paytm Build for India AI Hackathon. License details will be added when finalized.
